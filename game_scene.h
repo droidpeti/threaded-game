@@ -14,12 +14,17 @@ public:
     virtual void input_event(const Ref<InputEvent> &event);
 	virtual void update(float delta);
 	virtual void render();
+    void draw_player(Renderer *r);
 
 private:
     Ref<FrameBuffer> frame_buffer;
     Ref<Player> player;
 
-    // input
+    Ref<Texture> down_tex[3];
+    Ref<Texture> up_tex[3];
+    Ref<Texture> side_tex[3];
+    Ref<Texture> side_right_tex[3];
+
     bool left = false;
     bool right = false;
     bool up = false;
